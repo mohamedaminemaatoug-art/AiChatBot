@@ -1,0 +1,24 @@
+# 📦 requirements.txt - Dépendances du Chatbot IA
+# ============================================
+#
+# Installation: pip install -r requirements.txt
+#
+
+# Transformers pour les embeddings de texte
+# C'est la dépendance principale pour la similarité vectorielle
+sentence-transformers>=2.2.0
+
+# PyTorch - Backend pour les calculs (dépendance de sentence-transformers)
+# Installation rapide: pip install torch
+torch>=1.9.0
+
+# NumPy - Calculs numériques (dépendance de sentence-transformers)
+numpy>=1.21.0
+
+# SciPy - Calculs scientifiques (optionnel, mais peut aider)
+scipy>=1.7.0
+
+# Remarques:
+# - sentence-transformers inclut déjà les dépendances essentielles
+# - torch peut être lourd (~2GB), une version CPU suffit pour ce projet
+# - La première utilisation téléchargera le modèle (~500MB)

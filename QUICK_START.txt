@@ -1,0 +1,70 @@
+🤖 CHATBOT IA - GUIDE DE DÉMARRAGE ULTRA-RAPIDE
+==============================================
+
+CRÉÉ POUR VOUS! ✨
+
+─────────────────────────────────────────────────────────────
+⚡ 3 COMMANDES POUR DÉMARRER
+─────────────────────────────────────────────────────────────
+
+1. pip install -r requirements.txt
+
+2. python main.py
+
+3. Tapez votre question! 🎉
+
+
+─────────────────────────────────────────────────────────────
+💡 C'EST TOUT! LE CHATBOT FONCTIONNE MAINTENANT
+─────────────────────────────────────────────────────────────
+
+Essayez:
+  👤 Bonjour!
+  👤 Qu'est-ce que Python?
+  👤 Qui es-tu?
+
+Commandes spéciales:
+  • Tapez 'memory' pour voir l'historique
+  • Tapez 'debug' pour voir comment le bot analyse
+  • Tapez 'exit' pour quitter
+
+
+─────────────────────────────────────────────────────────────
+📚 RESSOURCES DISPONIBLES
+─────────────────────────────────────────────────────────────
+
+Pour en savoir plus:
+
+START_HERE.txt        ← Lire en premier!
+README.md             ← Guide complet
+TECHNICAL_GUIDE.md    ← Comment ça fonctionne
+FAQ.md                ← 40 questions-réponses
+INDEX.md              ← Navigation complète
+
+
+─────────────────────────────────────────────────────────────
+🔧 INSTALLATION AUTOMATISÉE (PLUS FACILE)
+─────────────────────────────────────────────────────────────
+
+python quick_start.py
+
+(Fait l'installation automatiquement)
+
+
+─────────────────────────────────────────────────────────────
+❓ QUESTIONS?
+─────────────────────────────────────────────────────────────
+
+1. Ça marche? Lancez et testez!
+2. Erreur? Consultez FAQ.md
+3. Trop lent? Normal à la 1ère fois (modèle se télécharge)
+4. Comment modifier? Consultez README.md
+
+
+─────────────────────────────────────────────────────────────
+🚀 C'EST PARTI!
+─────────────────────────────────────────────────────────────
+
+python main.py
+
+Bon codage! 💻

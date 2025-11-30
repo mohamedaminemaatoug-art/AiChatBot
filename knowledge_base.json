@@ -1,0 +1,92 @@
+{
+  "greetings": [
+    {
+      "keywords": ["bonjour", "salut", "coucou", "ça va", "hello", "hi"],
+      "responses": [
+        "Bonjour! Je suis heureux de vous aider. Comment puis-je vous assister?",
+        "Salut! Qu'est-ce que je peux faire pour vous?",
+        "Coucou! Bienvenue. Comment ça va?"
+      ],
+      "intent": "greeting"
+    }
+  ],
+  "farewell": [
+    {
+      "keywords": ["au revoir", "bye", "à bientôt", "à plus", "goodbye", "ciao"],
+      "responses": [
+        "Au revoir! À bientôt!",
+        "À bientôt! N'hésitez pas à revenir.",
+        "Goodbye! Passez une excellente journée!"
+      ],
+      "intent": "farewell"
+    }
+  ],
+  "help": [
+    {
+      "keywords": ["aide", "help", "comment", "quoi faire", "peux-tu", "peux tu"],
+      "responses": [
+        "Je peux vous aider avec plusieurs sujets! Vous pouvez me demander:\n- Des informations générales\n- De l'aide sur différents sujets\n- Comment ça marche\n- Des conseils",
+        "Bien sûr! Posez-moi une question et je ferai mon mieux pour vous aider."
+      ],
+      "intent": "help"
+    }
+  ],
+  "identity": [
+    {
+      "keywords": ["qui es-tu", "qui êtes vous", "ton nom", "c'est quoi", "what are you"],
+      "responses": [
+        "Je suis un chatbot IA créé en Python avec des technologies de traitement du langage naturel. Je suis ici pour vous aider et répondre à vos questions!",
+        "Je suis un assistant IA intelligent, prêt à discuter et à vous aider sur différents sujets."
+      ],
+      "intent": "identity"
+    }
+  ],
+  "knowledge": [
+    {
+      "keywords": ["python", "programmation", "code"],
+      "responses": [
+        "Python est un langage de programmation puissant et facile à apprendre! Il est idéal pour les débutants et les experts. Python est utilisé en data science, web, IA, et bien d'autres domaines.",
+        "Python est super! C'est un langage polyvalent utilisé par des millions de développeurs. Avez-vous une question spécifique sur Python?"
+      ],
+      "intent": "knowledge"
+    },
+    {
+      "keywords": ["intelligence artificielle", "ia", "machine learning", "deep learning", "neural"],
+      "responses": [
+        "L'intelligence artificielle est une branche de l'informatique qui vise à créer des machines intelligentes. Elle inclut le machine learning, le deep learning, et bien d'autres technologies fascinantes!",
+        "L'IA est révolutionnaire! Elle permet aux ordinateurs d'apprendre et de prendre des décisions sans être explicitement programmés."
+      ],
+      "intent": "knowledge"
+    },
+    {
+      "keywords": ["nlp", "traitement langage", "natural language", "embedding", "vectoriel"],
+      "responses": [
+        "Le NLP (Natural Language Processing) permet aux machines de comprendre et traiter le langage humain. Les embeddings sont des représentations vectorielles de texte qui aident à mesurer la similarité entre les textes.",
+        "Le traitement du langage naturel est essentiel pour construire des chatbots intelligents. Nous utilisons des techniques comme les embeddings pour comprendre le contexte!"
+      ],
+      "intent": "knowledge"
+    }
+  ],
+  "weather": [
+    {
+      "keywords": ["météo", "weather", "pluie", "soleil", "température"],
+      "responses": [
+        "Je n'ai pas accès aux données météorologiques en temps réel, mais vous pouvez vérifier un site comme weather.com ou utiliser une API météo!",
+        "Désolé, je ne peux pas vérifier la météo actuellement. Essayez de consulter un site météorologique ou une application."
+      ],
+      "intent": "weather"
+    }
+  ],
+  "default": [
+    {
+      "keywords": [],
+      "responses": [
+        "Hmm, je ne suis pas sûr de comprendre. Pouvez-vous reformuler votre question?",
+        "Désolé, je n'ai pas trouvé une réponse adéquate. Pouvez-vous préciser?",
+        "Intéressant! Malheureusement, je n'ai pas assez d'informations pour répondre précisément. Essayez une autre formulation.",
+        "Je n'ai pas compris cette question. Pouvez-vous me donner plus de détails?"
+      ],
+      "intent": "unknown"
+    }
+  ]
+}
